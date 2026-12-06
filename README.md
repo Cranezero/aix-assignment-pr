@@ -9,7 +9,7 @@
 | 류현성 | 전자공학부 | ksi7080z@naver.com |
 | 정재호 | 컴퓨터소프트웨어학부 | jaeho041005@outlook.com |
 
-**Video**: (작성중)
+**Video**: [![발표 영상](https://img.youtube.com/vi/s7s9xjaP1V0/0.jpg)](https://youtu.be/s7s9xjaP1V0)
 
 ## Table of Contents
 
@@ -468,7 +468,10 @@ Goal의 세 질문에 대한 답은 다음과 같다.
 - **해석의 근거**: 사례 분석은 사진을 직접 보고 해석한 것이다. 모델이 사진의 어느 부분을 근거로 예측했는지(어텐션 맵 등)는 확인하지 않았다.
 
 ### Contributions
-(작성중)
+- 이학영: 01, 02 노트북 (사진/자료 수집 및 정리)
+- 장윤도: 제로샷 + 선형 프로브 작성: 03, 04 노트북
+- 류현성: 파인튜닝 작성: 05 노트북
+- 정재호: 결과 비교, 블로그 작성, 영상 녹화: 06 노트북
 
 ## Appendix: Reproduction
 
